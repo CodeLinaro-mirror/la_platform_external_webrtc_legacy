@@ -30,7 +30,7 @@
 #include "webrtc/test/testsupport/fileutils.h"
 #ifdef WEBRTC_ANDROID_PLATFORM_BUILD
 #include "gtest/gtest.h"
-#include "external/webrtc/webrtc/modules/audio_processing/test/unittest.pb.h"
+#include "external/webrtc_legacy/webrtc/modules/audio_processing/test/unittest.pb.h"
 #else
 #include "testing/gtest/include/gtest/gtest.h"
 #include "webrtc/audio_processing/unittest.pb.h"
